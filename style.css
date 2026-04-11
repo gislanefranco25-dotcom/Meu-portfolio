@@ -1,6 +1,6 @@
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: Arial;
     background: #f1f5f9;
 }
 
@@ -14,7 +14,7 @@ header {
     align-items: center;
 }
 
-header a {
+nav a {
     color: white;
     margin-left: 20px;
     text-decoration: none;
@@ -24,29 +24,22 @@ header a {
 .hero {
     display: flex;
     align-items: center;
-    gap: 30px;
-    padding: 40px;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px;
     background: white;
-    margin: 30px;
-    border-radius: 15px;
 }
 
-/* FOTO */
 .foto {
     width: 150px;
     height: 150px;
     border-radius: 50%;
-    object-fit: cover;
     border: 4px solid #6366f1;
 }
 
 /* SEÇÕES */
 section {
-    margin: 30px;
-}
-
-h2 {
-    margin-bottom: 15px;
+    padding: 40px;
 }
 
 /* CARDS */
@@ -58,15 +51,15 @@ h2 {
 
 .card {
     background: white;
-    border-radius: 15px;
     width: 300px;
+    border-radius: 10px;
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
     overflow: hidden;
     transition: 0.3s;
 }
 
 .card:hover {
-    transform: translateY(-8px);
+    transform: translateY(-5px);
 }
 
 .card img {
@@ -75,20 +68,14 @@ h2 {
     object-fit: cover;
 }
 
-.card h3 {
-    margin: 10px;
+.card h3, .card p {
+    padding: 10px;
 }
 
-.card p {
-    margin: 10px;
-    color: #555;
-}
-
-/* RODAPÉ */
+/* FOOTER */
 footer {
-    background: #1e293b;
+    background: #4f46e5;
     color: white;
     text-align: center;
     padding: 15px;
-    margin-top: 40px;
 }
