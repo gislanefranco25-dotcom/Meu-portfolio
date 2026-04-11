@@ -1,67 +1,80 @@
 // PROJETOS
 const projetos = [
-  {
-    nome: "Sistema de Protocolo",
-    descricao: "Controle digital de documentos da prefeitura.",
-    icone: "📄"
-  },
-  {
-    nome: "Agendamento Público",
-    descricao: "Organização de atendimentos nas secretarias.",
-    icone: "📅"
-  },
-  {
-    nome: "Painel de Gestão",
-    descricao: "Dashboard com indicadores da administração municipal.",
-    icone: "📊"
-  }
+  { nome: "Sistema de Protocolo", descricao: "Controle digital de documentos.", icone: "📄" },
+  { nome: "Agendamento Público", descricao: "Organização de atendimentos.", icone: "📅" },
+  { nome: "Painel de Gestão", descricao: "Indicadores administrativos.", icone: "📊" }
 ];
 
 const container = document.getElementById("lista-projetos");
 
-projetos.forEach(projeto => {
+projetos.forEach(p => {
   const card = document.createElement("div");
   card.classList.add("card");
 
   card.innerHTML = `
-    <div class="icone">${projeto.icone}</div>
-    <h3>${projeto.nome}</h3>
-    <p>${projeto.descricao}</p>
+    <div class="icone">${p.icone}</div>
+    <h3>${p.nome}</h3>
+    <p>${p.descricao}</p>
     <a href="#">Abrir</a>
   `;
 
   container.appendChild(card);
 });
 
-// GRÁFICO
-const ctx = document.getElementById('grafico');
+// CONTADOR
+document.querySelectorAll('.contador').forEach(contador => {
+  const alvo = +contador.dataset.num;
+  let atual = 0;
+  const incremento = alvo / 50;
 
-new Chart(ctx, {
+  const timer = setInterval(() => {
+    atual += incremento;
+    if (atual >= alvo) {
+      contador.innerText = alvo;
+      clearInterval(timer);
+    } else {
+      contador.innerText = Math.floor(atual);
+    }
+  }, 30);
+});
+
+// GRÁFICO
+new Chart(document.getElementById('grafico'), {
   type: 'bar',
   data: {
     labels: ['Protocolos', 'Atendimentos', 'Cidadãos'],
     datasets: [{
-      label: 'Dados da Gestão',
       data: [120, 45, 300],
       backgroundColor: ['#2563eb', '#1e3a8a', '#16a34a']
     }]
+  },
+  options: {
+    animation: { duration: 2000 }
   }
 });
 
 // ANIMAÇÃO
 const elementos = document.querySelectorAll('.animar');
 
-function animarScroll() {
-  const alturaTela = window.innerHeight;
+function animar() {
+  const tela = window.innerHeight;
 
   elementos.forEach(el => {
-    const topo = el.getBoundingClientRect().top;
-
-    if (topo < alturaTela - 50) {
+    if (el.getBoundingClientRect().top < tela - 50) {
       el.classList.add('ativo');
     }
   });
 }
 
-window.addEventListener('scroll', animarScroll);
-animarScroll();
+window.addEventListener('scroll', animar);
+animar();
+
+// DARK MODE
+if (localStorage.getItem("modo") === "dark") {
+  document.body.classList.add("dark");
+}
+
+document.getElementById("darkModeBtn").onclick = () => {
+  document.body.classList.toggle("dark");
+  localStorage.setItem("modo", document.body.classList.contains("dark") ? "dark" : "light");
+};
