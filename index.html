@@ -3,62 +3,62 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sistema Municipal</title>
+  <title>Portal Municipal</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- MENU SUPERIOR -->
 <header class="topo">
-  <h2>🏛️ Prefeitura Municipal</h2>
+  <div class="logo">🏛️ Prefeitura Municipal</div>
   <nav>
     <a href="#dashboard">Dashboard</a>
-    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
     <a href="#projetos">Projetos</a>
     <a href="#contato">Contato</a>
   </nav>
+  <button id="darkModeBtn">🌙</button>
 </header>
 
-<!-- BANNER -->
 <section class="hero">
   <h1>Sistema de Gestão Municipal</h1>
   <p>Modernização e organização dos serviços públicos</p>
 </section>
 
-<!-- CONTEÚDO -->
-<main class="content">
+<section id="servicos" class="animar">
+  <h2>📌 Serviços</h2>
+  <div class="grid-servicos">
+    <div class="servico">📄 Protocolo</div>
+    <div class="servico">📅 Agendamento</div>
+    <div class="servico">👥 Atendimento</div>
+    <div class="servico">📊 Relatórios</div>
+  </div>
+</section>
 
-  <section id="dashboard" class="animar">
-    <h2>Painel Administrativo</h2>
+<section id="dashboard" class="animar">
+  <h2>Painel Administrativo</h2>
 
-    <div class="dashboard">
-      <div class="box">📄 Protocolos: 120</div>
-      <div class="box">📅 Atendimentos: 45</div>
-      <div class="box">👥 Cidadãos: 300</div>
-    </div>
+  <div class="dashboard">
+    <div class="box"><span class="contador" data-num="120">0</span><br>Protocolos</div>
+    <div class="box"><span class="contador" data-num="45">0</span><br>Atendimentos</div>
+    <div class="box"><span class="contador" data-num="300">0</span><br>Cidadãos</div>
+  </div>
 
-    <canvas id="grafico"></canvas>
-  </section>
+  <canvas id="grafico"></canvas>
+</section>
 
-  <section id="sobre" class="animar">
-    <h2>Sobre Mim</h2>
-    <p>
-      Atuando na Secretaria de Governo Municipal, com experiência em gestão administrativa e organização de processos públicos. 
-      Atualmente em formação na área de tecnologia, com foco na digitalização e melhoria dos serviços públicos.
-    </p>
-  </section>
+<section id="projetos" class="animar">
+  <h2>📁 Projetos Desenvolvidos</h2>
+  <div id="lista-projetos"></div>
+</section>
 
-  <section id="projetos" class="animar">
-    <h2>📁 Projetos Desenvolvidos</h2>
-    <div id="lista-projetos"></div>
-  </section>
+<section id="contato" class="animar">
+  <h2>Contato</h2>
+  <p>Email: sgoverno5@gmail.com</p>
+</section>
 
-  <section id="contato" class="animar">
-    <h2>Contato</h2>
-    <p>Email: sgoverno5@gmail.com</p>
-  </section>
-
-</main>
+<footer class="rodape">
+  <p>© 2026 Prefeitura Municipal</p>
+</footer>
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script src="script.js"></script>
