@@ -4,6 +4,7 @@ body {
     background: #eef1f7;
 }
 
+/* HEADER */
 header {
     background: #5f72bd;
     color: white;
@@ -12,9 +13,12 @@ header {
     justify-content: space-between;
 }
 
+/* HERO */
 .hero {
-    text-align: center;
-    padding: 40px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
     background: white;
 }
 
@@ -23,32 +27,37 @@ header {
     border-radius: 50%;
 }
 
-section {
-    padding: 30px;
+/* BOTÃO */
+.botao {
+    padding: 10px;
+    background: #5f72bd;
+    color: white;
+    text-decoration: none;
 }
 
+/* PROJETOS */
 .cards {
-    display: grid;
-    grid-template-columns: repeat(3, 200px);
+    display: flex;
     justify-content: center;
     gap: 20px;
 }
 
 .card {
     background: white;
+    padding: 10px;
     border-radius: 10px;
-    overflow: hidden;
+    width: 200px;
     text-align: center;
 }
 
 .card img {
     width: 100%;
-    height: 120px;
 }
 
+/* FOOTER */
 footer {
-    text-align: center;
-    padding: 10px;
     background: #5f72bd;
     color: white;
+    text-align: center;
+    padding: 10px;
 }
