@@ -1,12 +1,12 @@
 body {
     margin: 0;
-    font-family: Arial;
-    background: linear-gradient(to right, #eef2ff, #f8fafc);
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
 }
 
 /* HEADER */
 header {
-    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    background: linear-gradient(135deg, #667eea, #764ba2);
     color: white;
     padding: 15px 40px;
     display: flex;
@@ -21,12 +21,16 @@ nav a {
     font-weight: bold;
 }
 
+nav a:hover {
+    opacity: 0.8;
+}
+
 /* HERO */
 .hero {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 50px;
+    gap: 40px;
     padding: 60px;
     background: white;
 }
@@ -35,7 +39,8 @@ nav a {
     width: 160px;
     height: 160px;
     border-radius: 50%;
-    border: 5px solid #6366f1;
+    border: 5px solid #667eea;
+    object-fit: cover;
 }
 
 /* BOTÃO */
@@ -43,7 +48,7 @@ nav a {
     display: inline-block;
     margin-top: 15px;
     padding: 10px 20px;
-    background: #6366f1;
+    background: #667eea;
     color: white;
     border-radius: 8px;
     text-decoration: none;
@@ -51,44 +56,38 @@ nav a {
 }
 
 .botao:hover {
-    background: #4f46e5;
+    background: #764ba2;
 }
 
-/* SEÇÕES */
-section {
-    padding: 50px;
-    max-width: 1100px;
-    margin: auto;
+/* SOBRE */
+.sobre {
+    padding: 40px;
 }
 
-h2 {
-    font-size: 28px;
-}
-
-/* CARDS */
+/* PROJETOS */
 .cards {
     display: flex;
     justify-content: center;
-    gap: 20px;
-    flex-wrap: nowrap;
+    gap: 25px;
+    padding: 40px;
 }
 
 .card {
     background: white;
-    width: 250px;
-    border-radius: 15px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 280px;
+    border-radius: 12px;
     overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
     transition: 0.3s;
 }
 
 .card:hover {
-    transform: translateY(-8px) scale(1.02);
+    transform: translateY(-10px);
 }
 
 .card img {
     width: 100%;
-    height: 140px;
+    height: 160px;
     object-fit: cover;
 }
 
@@ -97,7 +96,7 @@ h2 {
 }
 
 .card p {
-    margin: 0 10px 10px;
+    margin: 10px;
     color: #555;
 }
 
@@ -105,21 +104,20 @@ h2 {
     margin: 10px;
     padding: 8px;
     border: none;
-    background: #6366f1;
+    background: #667eea;
     color: white;
     border-radius: 6px;
     cursor: pointer;
 }
 
 .card button:hover {
-    background: #4f46e5;
+    background: #764ba2;
 }
 
-/* FOOTER */
+/* RODAPÉ */
 footer {
-    background: #4f46e5;
-    color: white;
     text-align: center;
     padding: 15px;
-    margin-top: 30px;
+    background: #667eea;
+    color: white;
 }
