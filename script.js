@@ -1,27 +1,20 @@
 const projetos = [
   {
-    nome: "Portfólio",
-    descricao: "Site pessoal desenvolvido com HTML, CSS e JavaScript.",
-    link: "#"
+    nome: "Sistema de Protocolo Digital",
+    descricao: "Sistema para registro e acompanhamento de documentos oficiais da prefeitura.",
+    link: "#",
+    imagem: "https://via.placeholder.com/300x150"
   },
   {
-    nome: "Sistema Clínica",
-    descricao: "Sistema acadêmico para gestão de atendimentos.",
-    link: "#"
+    nome: "Agendamento de Atendimento",
+    descricao: "Sistema para organizar atendimentos ao cidadão nas secretarias municipais.",
+    link: "#",
+    imagem: "https://via.placeholder.com/300x150"
+  },
+  {
+    nome: "Painel de Gestão Municipal",
+    descricao: "Dashboard com indicadores e dados simulados da administração pública.",
+    link: "#",
+    imagem: "https://via.placeholder.com/300x150"
   }
 ];
-
-const container = document.getElementById("lista-projetos");
-
-projetos.forEach(projeto => {
-  const card = document.createElement("div");
-  card.classList.add("card");
-
-  card.innerHTML = `
-    <h3>${projeto.nome}</h3>
-    <p>${projeto.descricao}</p>
-    <a href="${projeto.link}" target="_blank">🔗 Ver projeto</a>
-  `;
-
-  container.appendChild(card);
-});
