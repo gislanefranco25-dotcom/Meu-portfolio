@@ -1,29 +1,31 @@
-// ARRAY DE PROJETOS
 const projetos = [
   {
-    nome: "Sistema de Protocolo",
-    descricao: "Controle de documentos administrativos."
+    nome: "Sistema de Protocolo Administrativo",
+    descricao: "Registro e controle de documentos oficiais da prefeitura.",
+    imagem: "images/protocolo.jpg"
   },
   {
-    nome: "Agendamento Público",
-    descricao: "Organização de atendimentos ao cidadão."
+    nome: "Agendamento de Atendimento ao Cidadão",
+    descricao: "Organização de atendimentos nas secretarias municipais.",
+    imagem: "images/atendimento.jpg"
   },
   {
-    nome: "Painel de Gestão",
-    descricao: "Indicadores administrativos."
+    nome: "Painel de Gestão Municipal",
+    descricao: "Acompanhamento de indicadores e demandas administrativas.",
+    imagem: "images/dashboard.jpg"
   }
 ];
 
-// RENDERIZAR NA TELA
 const lista = document.getElementById("lista-projetos");
 
-projetos.forEach(projeto => {
+projetos.forEach(p => {
   const div = document.createElement("div");
   div.classList.add("card");
 
   div.innerHTML = `
-    <h3>${projeto.nome}</h3>
-    <p>${projeto.descricao}</p>
+    <img src="${p.imagem}" class="img-card">
+    <h3>${p.nome}</h3>
+    <p>${p.descricao}</p>
   `;
 
   lista.appendChild(div);
