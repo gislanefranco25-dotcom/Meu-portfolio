@@ -1,36 +1,32 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html>
 <head>
-<meta charset="UTF-8">
 <title>Protocolo</title>
-
-<style>
-body {
-    font-family: Arial;
-    background: #eef1f7;
-}
-
-.container {
-    max-width: 900px;
-    margin: auto;
-    background: white;
-    padding: 20px;
-    border-radius: 10px;
-}
-</style>
 </head>
 
 <body>
 
-<div class="container">
-
 <h1>📄 Sistema de Protocolo</h1>
 
-<p>Aqui você cadastra documentos.</p>
+<input id="doc" placeholder="Documento">
+<button onclick="add()">Cadastrar</button>
 
+<table id="tabela"></table>
+
+<br>
 <a href="../index.html">⬅ Voltar</a>
 
-</div>
+<script>
+function add(){
+ let doc = document.getElementById("doc").value;
+
+ let tabela = document.getElementById("tabela");
+
+ let linha = tabela.insertRow();
+ linha.insertCell(0).innerText = doc;
+ linha.insertCell(1).innerText = "Registrado";
+}
+</script>
 
 </body>
 </html>
