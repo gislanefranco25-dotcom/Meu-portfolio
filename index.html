@@ -6,6 +6,7 @@
   <title>Painel Administrativo</title>
   <link rel="stylesheet" href="style.css">
 </head>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <body>
 
 <div class="container">
@@ -27,7 +28,7 @@
     <section id="dashboard">
       <h1>Painel Administrativo</h1>
       <div class="dashboard">
-        <div class="box">📄 Protocolos: 120</div>
+       <canvas id="grafico" style="max-width:600px; margin-top:20px;"></canvas> <div class="box">📄 Protocolos: 120</div>
         <div class="box">📅 Atendimentos: 45</div>
         <div class="box">👥 Cidadãos: 300</div>
       </div>
