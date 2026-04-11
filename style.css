@@ -25,7 +25,6 @@ header a {
     justify-content: space-between;
     align-items: center;
     padding: 40px;
-    flex-wrap: wrap;
 }
 
 .foto {
@@ -36,14 +35,10 @@ header a {
     object-fit: cover;
 }
 
-section {
-    padding: 40px;
-}
-
 .cards {
     display: flex;
     gap: 20px;
-    flex-wrap: wrap;
+    padding: 20px;
 }
 
 .card {
@@ -51,17 +46,12 @@ section {
     border-radius: 10px;
     width: 300px;
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-    overflow: hidden;
 }
 
 .card img {
     width: 100%;
     height: 180px;
     object-fit: cover;
-}
-
-.card h3, .card p {
-    padding: 10px;
 }
 
 footer {
