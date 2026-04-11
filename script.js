@@ -1,37 +1,30 @@
-// PROJETOS REAIS DA SUA ÁREA
+// ARRAY DE PROJETOS
 const projetos = [
   {
-    nome: "Sistema de Protocolo Administrativo",
-    descricao: "Registro e controle de documentos oficiais da prefeitura.",
-    icone: "📄",
-    imagem: "images/protocolo.jpg"
+    nome: "Sistema de Protocolo",
+    descricao: "Controle de documentos administrativos."
   },
   {
-    nome: "Agendamento de Atendimento ao Cidadão",
-    descricao: "Organização de atendimentos nas secretarias municipais.",
-    icone: "📅",
-    imagem: "images/atendimento.jpg"
+    nome: "Agendamento Público",
+    descricao: "Organização de atendimentos ao cidadão."
   },
   {
-    nome: "Painel de Gestão Municipal",
-    descricao: "Acompanhamento de indicadores e demandas administrativas.",
-    icone: "📊",
-    imagem: "images/dashboard.jpg"
+    nome: "Painel de Gestão",
+    descricao: "Indicadores administrativos."
   }
 ];
 
-const container = document.getElementById("lista-projetos");
+// RENDERIZAR NA TELA
+const lista = document.getElementById("lista-projetos");
 
-projetos.forEach(p => {
-  const card = document.createElement("div");
-  card.classList.add("card");
+projetos.forEach(projeto => {
+  const div = document.createElement("div");
+  div.classList.add("card");
 
-  card.innerHTML = `
-    <img src="${p.imagem}" class="img-projeto">
-    <div class="icone">${p.icone}</div>
-    <h3>${p.nome}</h3>
-    <p>${p.descricao}</p>
+  div.innerHTML = `
+    <h3>${projeto.nome}</h3>
+    <p>${projeto.descricao}</p>
   `;
 
-  container.appendChild(card);
+  lista.appendChild(div);
 });
