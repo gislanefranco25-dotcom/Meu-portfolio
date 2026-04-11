@@ -61,7 +61,7 @@ nav a {
     max-width: 600px;
     margin: auto;
     font-size: 16px;
-    line-height: 1.9;
+    line-height: 1.8;
     color: #666;
 }
 
@@ -88,7 +88,7 @@ nav a {
 }
 
 .card:hover {
-    transform: translateY(-8px) scale(1.02);
+    transform: translateY(-8px);
 }
 
 .card img {
@@ -114,19 +114,19 @@ nav a {
     transition: all 0.8s ease;
 }
 
-.fade-up {
-    transform: translateY(40px);
-}
-
-.fade-left {
-    transform: translateX(-40px);
-}
-
-.fade-right {
-    transform: translateX(40px);
-}
+.fade-up { transform: translateY(40px); }
+.fade-left { transform: translateX(-40px); }
+.fade-right { transform: translateX(40px); }
 
 .show {
     opacity: 1;
     transform: translate(0);
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
 }
