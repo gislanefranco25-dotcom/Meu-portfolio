@@ -4,16 +4,18 @@ body {
     background: #eef1f7;
 }
 
-/* HEADER */
+/* HEADER FIXO */
 header {
+    position: sticky;
+    top: 0;
     background: linear-gradient(135deg, #5f72bd, #9b23ea);
     color: white;
     padding: 15px 30px;
     display: flex;
     justify-content: space-between;
+    z-index: 1000;
 }
 
-/* MENU */
 nav a {
     color: white;
     margin-left: 20px;
@@ -26,7 +28,7 @@ nav a {
     align-items: center;
     justify-content: center;
     gap: 40px;
-    padding: 40px;
+    padding: 50px;
     background: white;
     flex-wrap: wrap;
 }
@@ -36,7 +38,6 @@ nav a {
     height: 130px;
     border-radius: 50%;
     border: 4px solid #9b23ea;
-    object-fit: cover;
 }
 
 /* BOTÃO */
@@ -61,7 +62,6 @@ section {
     margin: auto;
 }
 
-/* GRID (AQUI RESOLVE SEU PROBLEMA) */
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -78,24 +78,17 @@ section {
 }
 
 .card:hover {
-    transform: translateY(-8px);
+    transform: translateY(-10px);
 }
 
-/* IMAGEM */
 .card img {
-    width: 50%;
+    width: 100%;
     height: 140px;
     object-fit: cover;
 }
 
-/* TEXTO */
 .card-content {
     padding: 12px;
-}
-
-.card-content p {
-    font-size: 14px;
-    color: #555;
 }
 
 /* BOTÃO CARD */
@@ -117,6 +110,19 @@ footer {
     padding: 10px;
 }
 
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    font-size: 25px;
+    padding: 12px;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
 /* ANIMAÇÃO */
 .fade {
     opacity: 0;
@@ -127,4 +133,12 @@ footer {
 .fade.show {
     opacity: 1;
     transform: translateY(0);
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
 }
