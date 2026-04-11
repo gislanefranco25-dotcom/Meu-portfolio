@@ -1,12 +1,12 @@
-const elementos = document.querySelectorAll('.fade-up, .fade-left, .fade-right');
+const elementos = document.querySelectorAll('.fade');
 
 function animar() {
-    const alturaTela = window.innerHeight;
+    const altura = window.innerHeight;
 
     elementos.forEach((el, i) => {
         const pos = el.getBoundingClientRect().top;
 
-        if (pos < alturaTela - 80) {
+        if (pos < altura - 100) {
             setTimeout(() => {
                 el.classList.add('show');
             }, i * 120);
