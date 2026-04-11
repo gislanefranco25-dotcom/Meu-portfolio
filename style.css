@@ -148,3 +148,13 @@ section {
     flex-direction: column;
   }
 }
+.animar {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 0.6s;
+}
+
+.animar.ativo {
+  opacity: 1;
+  transform: translateY(0);
+}
