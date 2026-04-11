@@ -1,31 +1,24 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-br">
 <head>
+<meta charset="UTF-8">
 <title>Atendimento</title>
+<link rel="stylesheet" href="../style.css">
 </head>
 
 <body>
 
-<h1>📞 Atendimento</h1>
+<section>
+<h1>📞 Sistema de Atendimento</h1>
 
-<input id="nome" placeholder="Nome">
-<button onclick="atender()">Atender</button>
+<p>
+Sistema voltado para organização de atendimentos ao cidadão.
+Facilita o controle de filas, horários e demandas das secretarias.
+</p>
 
-<div id="lista"></div>
+<a href="../">← Voltar</a>
 
-<br>
-<a href="../index.html">⬅ Voltar</a>
-
-<script>
-function atender(){
- let nome = document.getElementById("nome").value;
-
- let p = document.createElement("p");
- p.innerText = "Atendido: " + nome;
-
- document.getElementById("lista").appendChild(p);
-}
-</script>
+</section>
 
 </body>
 </html>
