@@ -3,65 +3,79 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portal Municipal</title>
+  <title>Portfólio - Gislane Franco</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="topo">
-  <div class="logo">🏛️ Prefeitura Municipal</div>
+<!-- HEADER -->
+<header class="header">
+  <h2>Gislane Franco</h2>
   <nav>
-    <a href="#dashboard">Dashboard</a>
-    <a href="#servicos">Serviços</a>
+    <a href="#sobre">Sobre</a>
     <a href="#projetos">Projetos</a>
     <a href="#contato">Contato</a>
   </nav>
-  <button id="darkModeBtn">🌙</button>
 </header>
 
+<!-- HERO -->
 <section class="hero">
-  <h1>Sistema de Gestão Municipal</h1>
-  <p>Modernização e organização dos serviços públicos</p>
+  <div class="hero-texto">
+    <h1>👩‍💼 Secretária de Governo</h1>
+    <p>Gestão pública com foco em inovação e tecnologia</p>
+  </div>
+
+  <img src="images/perfil.jpg" class="hero-img">
 </section>
 
-<section id="servicos" class="animar">
-  <h2>📌 Serviços</h2>
-  <div class="grid-servicos">
-    <div class="servico">📄 Protocolo</div>
-    <div class="servico">📅 Agendamento</div>
-    <div class="servico">👥 Atendimento</div>
-    <div class="servico">📊 Relatórios</div>
+<!-- SOBRE -->
+<section id="sobre" class="secao">
+  <h2>Sobre Mim</h2>
+  <p>
+    Sou Secretária de Governo Municipal, com experiência em gestão administrativa,
+    atendimento institucional e organização de processos públicos.
+    Atualmente estudo Análise e Desenvolvimento de Sistemas, buscando unir tecnologia
+    e gestão pública para melhorar os serviços à população.
+  </p>
+</section>
+
+<!-- PROJETOS -->
+<section id="projetos" class="secao">
+  <h2>Projetos</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="images/protocolo.jpg">
+      <h3>Sistema de Protocolo</h3>
+      <p>Controle de documentos administrativos.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/atendimento.jpg">
+      <h3>Agendamento Público</h3>
+      <p>Organização de atendimentos ao cidadão.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/dashboard.jpg">
+      <h3>Painel de Gestão</h3>
+      <p>Indicadores e controle administrativo.</p>
+    </div>
+
   </div>
 </section>
 
-<section id="dashboard" class="animar">
-  <h2>Painel Administrativo</h2>
-
-  <div class="dashboard">
-    <div class="box"><span class="contador" data-num="120">0</span><br>Protocolos</div>
-    <div class="box"><span class="contador" data-num="45">0</span><br>Atendimentos</div>
-    <div class="box"><span class="contador" data-num="300">0</span><br>Cidadãos</div>
-  </div>
-
-  <canvas id="grafico"></canvas>
-</section>
-
-<section id="projetos" class="animar">
-  <h2>📁 Projetos Desenvolvidos</h2>
-  <div id="lista-projetos"></div>
-</section>
-
-<section id="contato" class="animar">
+<!-- CONTATO -->
+<section id="contato" class="secao">
   <h2>Contato</h2>
   <p>Email: sgoverno5@gmail.com</p>
 </section>
 
-<footer class="rodape">
-  <p>© 2026 Prefeitura Municipal</p>
+<!-- RODAPÉ -->
+<footer>
+  <p>© 2026 - Gislane Franco</p>
 </footer>
-
-<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-<script src="script.js"></script>
 
 </body>
 </html>
