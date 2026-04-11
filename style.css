@@ -9,12 +9,44 @@ body {
   background: #f1f5f9;
 }
 
-/* LAYOUT */
-.container {
+/* LOGIN */
+.login-container {
+  height: 100vh;
   display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1e3a8a;
 }
 
-/* SIDEBAR */
+.login-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* LAYOUT PRINCIPAL */
+.container {
+  display: flex; /* 🔥 ESSENCIAL */
+}
+
+/* MENU LATERAL */
 .sidebar {
   width: 220px;
   background: #1e3a8a;
@@ -50,6 +82,7 @@ body {
   padding: 30px;
 }
 
+/* SEÇÕES */
 section {
   margin-bottom: 40px;
 }
@@ -89,6 +122,10 @@ section {
 
 .card h3 {
   color: #1e3a8a;
+}
+
+.card p {
+  margin: 10px 0;
 }
 
 .card a {
