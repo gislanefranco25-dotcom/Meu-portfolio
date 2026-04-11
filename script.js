@@ -5,7 +5,7 @@ const projetos = [
         imagem: "imagens/protocolo.jpg"
     },
     {
-        titulo: "Agendamento de Atendimento",
+        titulo: "Agendamento de Atendimento ao Cidadão",
         descricao: "Organização de atendimentos nas secretarias municipais.",
         imagem: "imagens/atendimento.jpg"
     },
