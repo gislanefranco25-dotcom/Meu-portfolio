@@ -1,37 +1,85 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-<meta charset="UTF-8">
-<title>Protocolo</title>
-
-<style>
-body {
-    font-family: Arial;
-    background: #eef1f7;
-}
-
-.container {
-    max-width: 900px;
-    margin: auto;
-    background: white;
-    padding: 20px;
-    border-radius: 10px;
-}
-</style>
+    <meta charset="UTF-8">
+    <title>Portfólio - Gislane Franco</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<div class="container">
+<header>
+    <h1>Gislane Franco</h1>
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+    </nav>
+</header>
 
-<h1>📄 Sistema de Protocolo</h1>
+<section class="hero">
+    <img src="perfil2.jpg" class="foto">
 
-<p>Aqui você cadastra documentos.</p>
+    <div>
+        <h2>👩‍💼 Secretária de Governo</h2>
+        <p>
+            Experiência em gestão administrativa, atendimento institucional
+            e organização de processos públicos.
+        </p>
 
-<a href="../index.html">⬅ Voltar</a>
+        <a href="#projetos" class="botao">Ver Projetos</a>
+    </div>
+</section>
 
-</div>
+<section id="sobre" class="sobre">
+    <h2>Sobre mim</h2>
+
+    <div class="sobre-box">
+        <p>
+            Atuo na gestão pública com foco em inovação, organização e eficiência administrativa.
+            Tenho experiência em atendimento institucional e coordenação de processos.
+            Busco sempre melhorar os serviços públicos através da tecnologia.
+        </p>
+    </div>
+</section>
+
+<section id="projetos">
+    <h2>Meus Projetos</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="protocolo.jpg">
+            <div class="card-content">
+                <h3>Sistema de Protocolo</h3>
+                <p>Controle de documentos oficiais</p>
+                <a href="protocolo/">Ver projeto</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="atendimento.jpg">
+            <div class="card-content">
+                <h3>Atendimento</h3>
+                <p>Organização de atendimentos</p>
+                <a href="atendimento/">Ver projeto</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="painel.jpg">
+            <div class="card-content">
+                <h3>Painel de Gestão</h3>
+                <p>Acompanhamento de dados</p>
+                <a href="painel/">Ver projeto</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 - Gislane Franco</p>
+</footer>
 
 </body>
 </html>
-
