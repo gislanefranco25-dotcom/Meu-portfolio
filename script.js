@@ -1,11 +1,15 @@
-const elementos = document.querySelectorAll('.fade');
+const elementos = document.querySelectorAll('.fade-up, .fade-left, .fade-right');
 
 function animar() {
-    const altura = window.innerHeight;
+    const alturaTela = window.innerHeight;
 
-    elementos.forEach(el => {
-        if (el.getBoundingClientRect().top < altura - 80) {
-            el.classList.add('show');
+    elementos.forEach((el, i) => {
+        const pos = el.getBoundingClientRect().top;
+
+        if (pos < alturaTela - 80) {
+            setTimeout(() => {
+                el.classList.add('show');
+            }, i * 120);
         }
     });
 }
