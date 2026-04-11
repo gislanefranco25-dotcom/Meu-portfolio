@@ -6,7 +6,6 @@
   <title>Painel Administrativo</title>
   <link rel="stylesheet" href="style.css">
 </head>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <body>
 
 <div class="container">
@@ -25,16 +24,20 @@
   <!-- CONTEÚDO -->
   <main class="content">
 
-    <section id="dashboard">
+    <section id="dashboard" class="animar">
       <h1>Painel Administrativo</h1>
+
       <div class="dashboard">
-       <canvas id="grafico" style="max-width:600px; margin-top:20px;"></canvas> <div class="box">📄 Protocolos: 120</div>
+        <div class="box">📄 Protocolos: 120</div>
         <div class="box">📅 Atendimentos: 45</div>
         <div class="box">👥 Cidadãos: 300</div>
       </div>
+
+      <!-- GRÁFICO -->
+      <canvas id="grafico" style="max-width:600px; margin-top:20px;"></canvas>
     </section>
 
-    <section id="sobre">
+    <section id="sobre" class="animar">
       <h2>Sobre Mim</h2>
       <p>
         Secretária de Governo Municipal e estudante de Análise e Desenvolvimento de Sistemas,
@@ -42,12 +45,12 @@
       </p>
     </section>
 
-    <section id="projetos">
+    <section id="projetos" class="animar">
       <h2>Projetos</h2>
       <div id="lista-projetos"></div>
     </section>
 
-    <section id="contato">
+    <section id="contato" class="animar">
       <h2>Contato</h2>
       <p>Email: sgoverno5@gmail.com</p>
     </section>
@@ -56,6 +59,9 @@
 
 </div>
 
+<!-- CHART -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script src="script.js"></script>
+
 </body>
 </html>
