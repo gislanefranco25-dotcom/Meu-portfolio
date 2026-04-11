@@ -30,3 +30,16 @@ projetos.forEach(projeto => {
 
   container.appendChild(card);
 });
+const ctx = document.getElementById('grafico');
+
+new Chart(ctx, {
+  type: 'bar',
+  data: {
+    labels: ['Protocolos', 'Atendimentos', 'Cidadãos'],
+    datasets: [{
+      label: 'Dados da Gestão',
+      data: [120, 45, 300],
+      backgroundColor: ['#2563eb', '#1e3a8a', '#60a5fa']
+    }]
+  }
+});
