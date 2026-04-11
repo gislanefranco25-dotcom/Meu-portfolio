@@ -1,27 +1,24 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-br">
 <head>
+<meta charset="UTF-8">
 <title>Painel</title>
+<link rel="stylesheet" href="../style.css">
 </head>
 
 <body>
 
+<section>
 <h1>📊 Painel de Gestão</h1>
 
-<p id="p1">Protocolos: 0</p>
-<p id="p2">Atendimentos: 0</p>
+<p>
+Painel com indicadores administrativos para acompanhamento de dados em tempo real.
+Auxilia gestores na tomada de decisões estratégicas.
+</p>
 
-<button onclick="atualizar()">Atualizar</button>
+<a href="../">← Voltar</a>
 
-<br><br>
-<a href="../index.html">⬅ Voltar</a>
-
-<script>
-function atualizar(){
- document.getElementById("p1").innerText = "Protocolos: " + Math.floor(Math.random()*50);
- document.getElementById("p2").innerText = "Atendimentos: " + Math.floor(Math.random()*30);
-}
-</script>
+</section>
 
 </body>
 </html>
