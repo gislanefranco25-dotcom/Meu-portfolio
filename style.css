@@ -2,11 +2,15 @@ body {
     margin: 0;
     font-family: 'Segoe UI', sans-serif;
     background: #eef1f7;
+    color: #333;
 }
 
-.dark .sobre-box {
-    background: #1e1e1e;
+/* DARK MODE */
+.dark {
+    background: #121212;
+    color: white;
 }
+
 /* HEADER */
 header {
     position: sticky;
@@ -16,6 +20,7 @@ header {
     padding: 15px 30px;
     display: flex;
     justify-content: space-between;
+    align-items: center;
     box-shadow: 0 3px 10px rgba(0,0,0,0.1);
 }
 
@@ -23,6 +28,7 @@ nav a {
     color: white;
     margin-left: 20px;
     text-decoration: none;
+    font-weight: 500;
 }
 
 /* HERO */
@@ -31,9 +37,13 @@ nav a {
     align-items: center;
     justify-content: center;
     gap: 40px;
-    padding: 50px;
+    padding: 60px 20px;
     background: white;
     flex-wrap: wrap;
+}
+
+.dark .hero {
+    background: #1e1e1e;
 }
 
 .foto {
@@ -53,24 +63,47 @@ nav a {
     color: white;
     border-radius: 8px;
     text-decoration: none;
+    font-size: 14px;
 }
 
 /* SEÇÕES */
 section {
-    padding: 30px;
+    padding: 40px 20px;
     max-width: 1000px;
     margin: auto;
+}
+
+/* SOBRE */
+.sobre {
+    text-align: center;
+}
+
+.sobre-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.7;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.dark .sobre-box {
+    background: #1e1e1e;
 }
 
 /* PROJETOS */
 #projetos h2 {
     text-align: center;
-    margin-bottom: 25px;
+    margin-bottom: 30px;
 }
 
+/* GRID MAIS CONTROLADO (CORRIGE TAMANHO) */
 .cards {
     display: grid;
-    grid-template-columns: repeat(3, 250px);
+    grid-template-columns: repeat(auto-fit, minmax(220px, 250px));
     justify-content: center;
     gap: 20px;
 }
@@ -80,13 +113,20 @@ section {
     background: white;
     border-radius: 12px;
     overflow: hidden;
+    width: 100%;
+    max-width: 250px;
+    margin: auto;
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
     transition: 0.3s;
 }
 
+.dark .card {
+    background: #1e1e1e;
+}
+
 .card:hover {
-    transform: translateY(-10px) scale(1.02);
-    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
 }
 
 .card img {
@@ -99,9 +139,18 @@ section {
     padding: 12px;
 }
 
+.card-content h3 {
+    font-size: 15px;
+    margin: 5px 0;
+}
+
 .card-content p {
     font-size: 13px;
     color: #555;
+}
+
+.dark .card-content p {
+    color: #ccc;
 }
 
 .card-content a {
@@ -112,6 +161,7 @@ section {
     color: white;
     border-radius: 6px;
     text-decoration: none;
+    font-size: 12px;
 }
 
 /* FOOTER */
@@ -119,7 +169,8 @@ footer {
     background: #5f72bd;
     color: white;
     text-align: center;
-    padding: 10px;
+    padding: 12px;
+    margin-top: 40px;
 }
 
 /* ANIMAÇÃO */
@@ -135,25 +186,12 @@ footer {
 }
 
 /* RESPONSIVO */
-@media (max-width: 900px) {
+@media (max-width: 768px) {
+    .hero {
+        text-align: center;
+    }
+
     .cards {
         grid-template-columns: 1fr;
     }
-}
-/* SOBRE */
-.sobre {
-    text-align: center;
-}
-
-.sobre-box {
-    background: white;
-    padding: 25px;
-    border-radius: 12px;
-    margin-top: 15px;
-    line-height: 1.6;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-}
-
-.dark .sobre-box {
-    background: #1e1e1e;
 }
