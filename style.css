@@ -7,10 +7,10 @@ body {
 
 /* HEADER */
 header {
+    text-align: center;
+    padding: 20px;
     background: #4f6ef7;
     color: white;
-    padding: 20px;
-    text-align: center;
 }
 
 nav a {
@@ -22,12 +22,12 @@ nav a {
 /* HERO */
 .hero {
     display: flex;
-    align-items: center;
     justify-content: center;
-    gap: 40px;
+    align-items: center;
+    gap: 30px;
     padding: 60px;
-    flex-wrap: wrap;
     background: white;
+    flex-wrap: wrap;
 }
 
 .foto {
@@ -39,10 +39,10 @@ nav a {
 .botao {
     display: inline-block;
     margin-top: 15px;
-    padding: 10px 22px;
-    background: linear-gradient(135deg, #5f72ff, #9b5cff);
+    padding: 10px 20px;
+    background: #4f6ef7;
     color: white;
-    border-radius: 20px;
+    border-radius: 6px;
     text-decoration: none;
     transition: 0.3s;
 }
@@ -60,9 +60,8 @@ nav a {
 .sobre-texto {
     max-width: 600px;
     margin: auto;
-    font-size: 16px;
     line-height: 1.8;
-    color: #666;
+    color: #555;
 }
 
 /* PROJETOS */
@@ -81,10 +80,10 @@ nav a {
 .card {
     width: 220px;
     background: white;
-    border-radius: 12px;
+    border-radius: 10px;
     padding: 10px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    transition: 0.3s ease;
+    transition: 0.3s;
 }
 
 .card:hover {
@@ -97,36 +96,14 @@ nav a {
     object-fit: cover;
 }
 
-.card h3 {
-    margin: 10px 0 5px;
-}
-
-.card p {
-    font-size: 14px;
-    color: #666;
-}
-
-/* ANIMAÇÕES */
-.fade-up,
-.fade-left,
-.fade-right {
+/* ANIMAÇÃO */
+.fade {
     opacity: 0;
-    transition: all 0.8s ease;
+    transform: translateY(30px);
+    transition: 0.6s ease;
 }
 
-.fade-up { transform: translateY(40px); }
-.fade-left { transform: translateX(-40px); }
-.fade-right { transform: translateX(40px); }
-
-.show {
+.fade.show {
     opacity: 1;
-    transform: translate(0);
-}
-
-/* RESPONSIVO */
-@media (max-width: 768px) {
-    .hero {
-        flex-direction: column;
-        text-align: center;
-    }
+    transform: translateY(0);
 }
