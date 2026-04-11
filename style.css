@@ -1,15 +1,16 @@
 /* PROJETOS */
 #projetos {
-    max-width: 900px;
+    max-width: 800px; /* 👈 diminui a largura total */
     margin: auto;
 }
 
 /* GRID RESPONSIVO */
-.cards {
+..cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(3, 1fr); /* 👈 força 3 cards por linha */
     gap: 20px;
 }
+
 
 /* CARD */
 .card {
@@ -26,11 +27,8 @@
 
 /* IMAGEM AJUSTADA */
 .card img {
-    width: 100%;
-    height: 120px; /* 👈 menor e mais bonito */
-    object-fit: cover;
+    height: 100px; /* 👈 imagem menor */
 }
-
 /* TEXTO */
 .card-content {
     padding: 12px;
