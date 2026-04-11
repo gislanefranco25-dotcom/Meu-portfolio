@@ -4,12 +4,79 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfólio - Gislane Franco</title>
-  <link rel="stylesheet" href="style.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI';
+    }
+
+    body {
+      background: #f1f5f9;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+      background: #1e3a8a;
+      color: white;
+    }
+
+    header a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 50px;
+      background: linear-gradient(120deg, #1e3a8a, #16a34a);
+      color: white;
+    }
+
+    .hero img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid white;
+    }
+
+    section {
+      padding: 40px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #1e3a8a;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+
 </head>
 <body>
 
-<!-- HEADER -->
-<header class="header">
+<header>
   <h2>Gislane Franco</h2>
   <nav>
     <a href="#sobre">Sobre</a>
@@ -18,61 +85,54 @@
   </nav>
 </header>
 
-<!-- HERO -->
 <section class="hero">
-  <div class="hero-texto">
+
+  <div>
     <h1>👩‍💼 Secretária de Governo</h1>
     <p>Gestão pública com foco em inovação e tecnologia</p>
   </div>
 
-  <img src="images/perfil.jpg" class="hero-img">
+  <!-- SUA FOTO AQUI -->
+  <img src="data:image/jpeg;base64,COLE_AQUI_BASE64">
+
 </section>
 
-<!-- SOBRE -->
-<section id="sobre" class="secao">
+<section id="sobre">
   <h2>Sobre Mim</h2>
   <p>
     Sou Secretária de Governo Municipal, com experiência em gestão administrativa,
     atendimento institucional e organização de processos públicos.
-    Atualmente estudo Análise e Desenvolvimento de Sistemas, buscando unir tecnologia
-    e gestão pública para melhorar os serviços à população.
+    Estudante de Análise e Desenvolvimento de Sistemas.
   </p>
 </section>
 
-<!-- PROJETOS -->
-<section id="projetos" class="secao">
+<section id="projetos">
   <h2>Projetos</h2>
 
   <div class="grid">
-
     <div class="card">
-      <img src="images/protocolo.jpg">
       <h3>Sistema de Protocolo</h3>
       <p>Controle de documentos administrativos.</p>
     </div>
 
     <div class="card">
-      <img src="images/atendimento.jpg">
       <h3>Agendamento Público</h3>
-      <p>Organização de atendimentos ao cidadão.</p>
+      <p>Organização de atendimentos.</p>
     </div>
 
     <div class="card">
-      <img src="images/dashboard.jpg">
       <h3>Painel de Gestão</h3>
-      <p>Indicadores e controle administrativo.</p>
+      <p>Indicadores administrativos.</p>
     </div>
-
   </div>
+
 </section>
 
-<!-- CONTATO -->
-<section id="contato" class="secao">
+<section id="contato">
   <h2>Contato</h2>
   <p>Email: sgoverno5@gmail.com</p>
 </section>
 
-<!-- RODAPÉ -->
 <footer>
   <p>© 2026 - Gislane Franco</p>
 </footer>
