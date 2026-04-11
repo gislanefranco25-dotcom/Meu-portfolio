@@ -1,16 +1,16 @@
 const elementos = document.querySelectorAll('.fade');
 
-function mostrarAnimacao() {
-    const topoTela = window.innerHeight;
+function animar() {
+    const alturaTela = window.innerHeight;
 
     elementos.forEach(el => {
-        const posicao = el.getBoundingClientRect().top;
+        const pos = el.getBoundingClientRect().top;
 
-        if (posicao < topoTela - 100) {
+        if (pos < alturaTela - 80) {
             el.classList.add('show');
         }
     });
 }
 
-window.addEventListener('scroll', mostrarAnimacao);
-window.addEventListener('load', mostrarAnimacao);
+window.addEventListener('scroll', animar);
+window.addEventListener('load', animar);
