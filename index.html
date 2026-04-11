@@ -3,10 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <title>Portfólio - Gislane Franco</title>
+
+    <!-- LIGAÇÃO COM O CSS (ESSA LINHA É O MAIS IMPORTANTE) -->
     <link rel="stylesheet" href="estilo.css">
 </head>
+
 <body>
 
+<!-- MENU -->
 <header>
     <h1>Gislane Franco</h1>
     <nav>
@@ -15,15 +19,18 @@
     </nav>
 </header>
 
+<!-- TOPO COM FOTO -->
 <section class="hero">
     <div>
         <h2>👩‍💼 Secretária de Governo</h2>
         <p>Gestão pública com foco em inovação, organização e eficiência administrativa.</p>
     </div>
 
+    <!-- SUA FOTO -->
     <img src="imagens/perfil.jpg" class="foto">
 </section>
 
+<!-- SOBRE -->
 <section id="sobre">
     <h2>Sobre Mim</h2>
     <p>
@@ -33,15 +40,38 @@
     </p>
 </section>
 
+<!-- PROJETOS -->
 <section id="projetos">
     <h2>Projetos Desenvolvidos</h2>
-    <div id="lista-projetos" class="cards"></div>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="imagens/protocolo.jpg">
+            <h3>Sistema de Protocolo Administrativo</h3>
+            <p>Registro e controle de documentos oficiais da prefeitura.</p>
+        </div>
+
+        <div class="card">
+            <img src="imagens/atendimento.jpg">
+            <h3>Agendamento de Atendimento</h3>
+            <p>Organização de atendimentos nas secretarias municipais.</p>
+        </div>
+
+        <div class="card">
+            <img src="imagens/painel.jpg">
+            <h3>Painel de Gestão Municipal</h3>
+            <p>Acompanhamento de indicadores e demandas administrativas.</p>
+        </div>
+
+    </div>
+
 </section>
 
+<!-- RODAPÉ -->
 <footer>
     <p>© 2026 - Gislane Franco</p>
 </footer>
 
-<script src="script.js"></script>
 </body>
 </html>
