@@ -2,16 +2,17 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  transition: all 0.3s ease;
 }
 
 body {
   font-family: 'Segoe UI', sans-serif;
-  background: #f1f5f9;
+  background: linear-gradient(#eef2ff, #f8fafc);
 }
 
-/* MENU SUPERIOR */
+/* TOPO */
 .topo {
-  background: #1e3a8a;
+  background: linear-gradient(90deg, #1e3a8a, #1e40af);
   color: white;
   padding: 15px 30px;
   display: flex;
@@ -19,34 +20,48 @@ body {
   align-items: center;
 }
 
-.topo nav a {
+.topo a {
   color: white;
   margin-left: 20px;
   text-decoration: none;
 }
 
-.topo nav a:hover {
-  color: #93c5fd;
+/* DARK BUTTON */
+#darkModeBtn {
+  padding: 6px 12px;
+  border: none;
+  background: linear-gradient(90deg, #16a34a, #2563eb);
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
 }
 
 /* HERO */
 .hero {
-  background: linear-gradient(90deg, #1e3a8a, #16a34a);
+  background: linear-gradient(120deg, #1e3a8a, #16a34a);
   color: white;
-  padding: 50px 30px;
+  padding: 60px 30px;
 }
 
-.hero h1 {
-  font-size: 28px;
-}
-
-.hero p {
-  margin-top: 10px;
-}
-
-/* CONTEÚDO */
-.content {
+/* SECTIONS */
+section {
   padding: 30px;
+}
+
+/* SERVIÇOS */
+.grid-servicos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.servico {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
 }
 
 /* DASHBOARD */
@@ -59,61 +74,57 @@ body {
 .box {
   flex: 1;
   background: white;
-  padding: 20px;
-  border-radius: 10px;
+  padding: 25px;
+  border-radius: 15px;
   text-align: center;
   font-weight: bold;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
 }
 
 /* PROJETOS */
 #lista-projetos {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 20px;
 }
 
 .card {
   background: white;
   padding: 20px;
-  border-radius: 12px;
-  border-left: 6px solid #16a34a;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
-  transition: 0.3s;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
 }
 
 .card:hover {
-  transform: translateY(-5px);
+  transform: translateY(-8px);
 }
 
 .card .icone {
   font-size: 30px;
 }
 
-.card h3 {
-  color: #1e3a8a;
-  margin: 10px 0;
-}
-
-.card p {
-  font-size: 14px;
-}
-
 .card a {
   display: inline-block;
   margin-top: 10px;
-  padding: 8px 12px;
-  background: #16a34a;
+  padding: 10px;
+  background: linear-gradient(90deg, #16a34a, #2563eb);
   color: white;
-  border-radius: 6px;
+  border-radius: 20px;
   text-decoration: none;
+}
+
+/* RODAPÉ */
+.rodape {
+  background: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 15px;
 }
 
 /* ANIMAÇÃO */
 .animar {
   opacity: 0;
-  transform: translateY(30px);
-  transition: 0.6s;
+  transform: translateY(40px);
 }
 
 .animar.ativo {
@@ -121,9 +132,14 @@ body {
   transform: translateY(0);
 }
 
-/* RESPONSIVO */
-@media (max-width: 768px) {
-  .dashboard {
-    flex-direction: column;
-  }
+/* DARK MODE */
+.dark {
+  background: #0f172a;
+  color: white;
+}
+
+.dark .box,
+.dark .card,
+.dark .servico {
+  background: #1e293b;
 }
