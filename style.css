@@ -1,10 +1,9 @@
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: Arial;
     background: #f5f7fa;
 }
 
-/* HEADER */
 header {
     background: #1e3a8a;
     color: white;
@@ -19,14 +18,13 @@ header a {
     text-decoration: none;
 }
 
-/* HERO */
 .hero {
     background: linear-gradient(120deg, #1e3a8a, #16a34a);
     color: white;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 50px;
+    padding: 40px;
     flex-wrap: wrap;
 }
 
@@ -38,12 +36,10 @@ header a {
     object-fit: cover;
 }
 
-/* SEÇÕES */
 section {
     padding: 40px;
 }
 
-/* PROJETOS */
 .cards {
     display: flex;
     gap: 20px;
@@ -56,11 +52,6 @@ section {
     width: 300px;
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
     overflow: hidden;
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-8px);
 }
 
 .card img {
@@ -69,11 +60,10 @@ section {
     object-fit: cover;
 }
 
-.card-content {
-    padding: 15px;
+.card h3, .card p {
+    padding: 10px;
 }
 
-/* FOOTER */
 footer {
     background: #1e3a8a;
     color: white;
