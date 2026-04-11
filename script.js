@@ -1,19 +1,19 @@
 const projetos = [
   {
-    nome: "Sistema de Protocolo Digital",
-    descricao: "Sistema para registro e acompanhamento de documentos oficiais da prefeitura.",
+    nome: "Sistema de Protocolo",
+    descricao: "Controle digital de documentos e processos administrativos.",
     link: "#",
     imagem: "https://via.placeholder.com/300x150"
   },
   {
-    nome: "Agendamento de Atendimento",
-    descricao: "Sistema para organizar atendimentos ao cidadão nas secretarias municipais.",
+    nome: "Agendamento Público",
+    descricao: "Sistema para marcação de atendimentos nas secretarias.",
     link: "#",
     imagem: "https://via.placeholder.com/300x150"
   },
   {
-    nome: "Painel de Gestão Municipal",
-    descricao: "Dashboard com indicadores e dados simulados da administração pública.",
+    nome: "Painel de Gestão",
+    descricao: "Dashboard com indicadores da administração municipal.",
     link: "#",
     imagem: "https://via.placeholder.com/300x150"
   }
