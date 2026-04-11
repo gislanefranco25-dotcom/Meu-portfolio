@@ -4,76 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfólio - Gislane Franco</title>
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Segoe UI';
-    }
-
-    body {
-      background: #f1f5f9;
-    }
-
-    header {
-      display: flex;
-      justify-content: space-between;
-      padding: 20px;
-      background: #1e3a8a;
-      color: white;
-    }
-
-    header a {
-      color: white;
-      margin-left: 20px;
-      text-decoration: none;
-    }
-
-    .hero {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 50px;
-      background: linear-gradient(120deg, #1e3a8a, #16a34a);
-      color: white;
-    }
-
-    .hero img {
-      width: 180px;
-      height: 180px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 4px solid white;
-    }
-
-    section {
-      padding: 40px;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: white;
-      padding: 15px;
-      border-radius: 12px;
-      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-    }
-
-    footer {
-      background: #1e3a8a;
-      color: white;
-      text-align: center;
-      padding: 15px;
-    }
-  </style>
-
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <header>
@@ -81,62 +14,38 @@
   <nav>
     <a href="#sobre">Sobre</a>
     <a href="#projetos">Projetos</a>
-    <a href="#contato">Contato</a>
   </nav>
 </header>
 
-<section class="hero">
-
-  <div>
-    <h1>👩‍💼 Secretária de Governo</h1>
-    <p>Gestão pública com foco em inovação e tecnologia</p>
-  </div>
-
-  <!-- SUA FOTO -->
-  <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wgARCAZABLADASIAAhEBAxEB/8QAGwAAAwEBAQEBAAAAAAAAAAAAAAECAwQFBgf/xAAYAQEBAQEBAAAAAAAAAAAAAAAAAQIDBP/aAAwDAQACEAMQAAAC9Fy0rpxcKBgCKKs354CqizFqhABUs1HmS0DBiTZpee5yG2I2UT0YA10c9AB04aTGdIN8dsiGC9XJ2cgxOurl3wgqQrcxITZSQVusiBsQIKJLk2M91gMVF464HXy6aHMNAIGAXeHUcrAQNJ6uXoXnARNOtEwnLSTtWmMpGWdiAKuJ...">
-
-</section>
-
+<!-- SOBRE -->
 <section id="sobre">
-  <h2>Sobre Mim</h2>
-  <p>
-    Sou Secretária de Governo Municipal, com experiência em gestão administrativa,
-    atendimento institucional e organização de processos públicos.
-    Atualmente estudo Análise e Desenvolvimento de Sistemas, buscando unir tecnologia
-    e gestão pública.
-  </p>
-</section>
+  <div class="container">
 
-<section id="projetos">
-  <h2>Projetos</h2>
+    <img src="images/perfil.jpg" class="foto">
 
-  <div class="grid">
-    <div class="card">
-      <h3>Sistema de Protocolo</h3>
-      <p>Controle de documentos administrativos.</p>
+    <div>
+      <h1>👩‍💼 Secretária de Governo</h1>
+      <p>
+        Sou Secretária de Governo Municipal, com experiência em gestão administrativa,
+        atendimento institucional e organização de processos públicos.
+        Estudante de Análise e Desenvolvimento de Sistemas.
+      </p>
     </div>
 
-    <div class="card">
-      <h3>Agendamento Público</h3>
-      <p>Organização de atendimentos ao cidadão.</p>
-    </div>
-
-    <div class="card">
-      <h3>Painel de Gestão</h3>
-      <p>Indicadores administrativos.</p>
-    </div>
   </div>
-
 </section>
 
-<section id="contato">
-  <h2>Contato</h2>
-  <p>Email: sgoverno5@gmail.com</p>
+<!-- PROJETOS -->
+<section id="projetos">
+  <h2>Meus Projetos</h2>
+  <div id="lista-projetos" class="grid"></div>
 </section>
 
 <footer>
   <p>© 2026 - Gislane Franco</p>
 </footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
