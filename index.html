@@ -1,24 +1,28 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <title>Portfólio - Gislane Franco</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfólio - Gislane Franco</title>
+
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
 <header>
     <h1>Gislane Franco</h1>
+
     <nav>
         <a href="#sobre">Sobre</a>
         <a href="#projetos">Projetos</a>
+        <button id="darkMode">🌙</button>
     </nav>
 </header>
 
-<!-- HERO -->
-<section class="hero">
-    <img src="perfil2.jpg" class="foto">
+<section class="hero fade">
+    <img src="perfil.jpg" class="foto">
 
     <div>
         <h2>👩‍💼 Secretária de Governo</h2>
@@ -31,59 +35,60 @@
     </div>
 </section>
 
-<!-- SOBRE -->
-<section id="sobre" class="sobre">
+<section id="sobre" class="fade">
     <h2>Sobre mim</h2>
-
-    <div class="sobre-box">
-        <p>
-            Atuo na gestão pública com foco em inovação, organização e eficiência administrativa.
-            Tenho experiência em atendimento institucional, coordenação de processos e suporte à gestão pública.
-            Busco sempre melhorar os serviços através da tecnologia.
-        </p>
-    </div>
+    <p>
+        Atuo na gestão pública com foco em inovação, organização e eficiência.
+        Busco melhorar serviços através da tecnologia.
+    </p>
 </section>
 
-<!-- PROJETOS -->
 <section id="projetos">
-    <h2>Meus Projetos</h2>
+    <h2 class="fade">Meus Projetos</h2>
 
     <div class="cards">
 
-        <div class="card">
-            <img src="protocolo.jpg" alt="Sistema de Protocolo">
+        <div class="card fade" onclick="abrirModal('Sistema de Protocolo')">
+            <img src="protocolo.jpg">
             <div class="card-content">
                 <h3>Sistema de Protocolo</h3>
                 <p>Controle de documentos oficiais</p>
-                <a href="protocolo/">Ver projeto</a>
             </div>
         </div>
 
-        <div class="card">
-            <img src="atendimento.jpg" alt="Atendimento">
+        <div class="card fade" onclick="abrirModal('Atendimento')">
+            <img src="atendimento.jpg">
             <div class="card-content">
                 <h3>Atendimento</h3>
                 <p>Organização de atendimentos</p>
-                <a href="atendimento/">Ver projeto</a>
             </div>
         </div>
 
-        <div class="card">
-            <img src="painel.jpg" alt="Painel de Gestão">
+        <div class="card fade" onclick="abrirModal('Painel de Gestão')">
+            <img src="painel.jpg">
             <div class="card-content">
                 <h3>Painel de Gestão</h3>
                 <p>Acompanhamento de dados</p>
-                <a href="painel/">Ver projeto</a>
             </div>
         </div>
 
     </div>
 </section>
 
-<!-- FOOTER -->
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span onclick="fecharModal()">X</span>
+        <h2 id="tituloProjeto"></h2>
+        <p>Projeto desenvolvido para fins acadêmicos e demonstração de habilidades.</p>
+    </div>
+</div>
+
 <footer>
     <p>© 2026 - Gislane Franco</p>
 </footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
