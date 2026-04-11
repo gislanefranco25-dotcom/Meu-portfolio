@@ -1,55 +1,25 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html>
 <head>
-<meta charset="UTF-8">
 <title>Painel</title>
-
-<style>
-body {
-    font-family: Arial;
-    background: #eef1f7;
-}
-
-.container {
-    max-width: 800px;
-    margin: auto;
-    background: white;
-    padding: 20px;
-    border-radius: 10px;
-}
-
-.box {
-    background: #5f72bd;
-    color: white;
-    padding: 20px;
-    margin: 10px;
-    border-radius: 10px;
-    display: inline-block;
-}
-</style>
 </head>
 
 <body>
 
-<div class="container">
-
 <h1>📊 Painel de Gestão</h1>
 
-<div class="box">Protocolos: <span id="p1">0</span></div>
-<div class="box">Atendimentos: <span id="p2">0</span></div>
+<p id="p1">Protocolos: 0</p>
+<p id="p2">Atendimentos: 0</p>
 
-<br><br>
-<button onclick="atualizar()">Atualizar Dados</button>
+<button onclick="atualizar()">Atualizar</button>
 
 <br><br>
 <a href="../index.html">⬅ Voltar</a>
 
-</div>
-
 <script>
 function atualizar(){
- document.getElementById("p1").innerText = Math.floor(Math.random()*50);
- document.getElementById("p2").innerText = Math.floor(Math.random()*30);
+ document.getElementById("p1").innerText = "Protocolos: " + Math.floor(Math.random()*50);
+ document.getElementById("p2").innerText = "Atendimentos: " + Math.floor(Math.random()*30);
 }
 </script>
 
