@@ -1,27 +1,27 @@
 const projetos = [
   {
-    nome: "Sistema de Clínica",
-    descricao: "Sistema de gestão de atendimentos.",
-    link: "https://github.com/gislanefranco25-ponto-com"
+    nome: "Portfólio",
+    descricao: "Meu site pessoal",
+    link: "#"
   },
   {
-    nome: "Controle de Estoque",
-    descricao: "Aplicação de controle de produtos.",
-    link: "https://github.com/gislanefranco25-ponto-com"
+    nome: "Sistema Clínica",
+    descricao: "Projeto acadêmico",
+    link: "#"
   }
 ];
 
-const container = document.getElementById("projetos-container");
+const container = document.getElementById("lista-projetos");
 
-projetos.forEach(p => {
-  const div = document.createElement("div");
-  div.classList.add("card");
+projetos.forEach(projeto => {
+  const card = document.createElement("div");
+  card.classList.add("card");
 
-  div.innerHTML = `
-    <h3>${p.nome}</h3>
-    <p>${p.descricao}</p>
-    <a href="${p.link}" target="_blank">Ver Projeto</a>
+  card.innerHTML = `
+    <h3>${projeto.nome}</h3>
+    <p>${projeto.descricao}</p>
+    <a href="${projeto.link}">Ver projeto</a>
   `;
 
-  container.appendChild(div);
+  container.appendChild(card);
 });
