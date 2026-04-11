@@ -1,32 +1,24 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-br">
 <head>
+<meta charset="UTF-8">
 <title>Protocolo</title>
+<link rel="stylesheet" href="../style.css">
 </head>
 
 <body>
 
+<section>
 <h1>📄 Sistema de Protocolo</h1>
 
-<input id="doc" placeholder="Documento">
-<button onclick="add()">Cadastrar</button>
+<p>
+Sistema para registro e controle de documentos oficiais da prefeitura.
+Permite organização, consulta e acompanhamento dos processos administrativos.
+</p>
 
-<table id="tabela"></table>
+<a href="../">← Voltar</a>
 
-<br>
-<a href="../index.html">⬅ Voltar</a>
-
-<script>
-function add(){
- let doc = document.getElementById("doc").value;
-
- let tabela = document.getElementById("tabela");
-
- let linha = tabela.insertRow();
- linha.insertCell(0).innerText = doc;
- linha.insertCell(1).innerText = "Registrado";
-}
-</script>
+</section>
 
 </body>
 </html>
