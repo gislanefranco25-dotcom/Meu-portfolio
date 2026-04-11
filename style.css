@@ -7,26 +7,35 @@ body {
 
 /* HEADER */
 header {
+    background: linear-gradient(135deg, #4f6ef7, #6a8cff);
+    padding: 18px;
     text-align: center;
-    padding: 20px;
-    background: #4f6ef7;
     color: white;
+}
+
+header h1 {
+    font-size: 22px;
+    font-weight: 500;
 }
 
 nav a {
     color: white;
     margin: 0 10px;
+    font-size: 14px;
     text-decoration: none;
+    opacity: 0.9;
 }
 
 /* HERO */
 .hero {
+    max-width: 900px;
+    margin: auto;
     display: flex;
     align-items: center;
-    justify-content: center;
     gap: 40px;
     padding: 80px 20px;
     flex-wrap: wrap;
+    justify-content: center;
     background: white;
 }
 
@@ -35,24 +44,28 @@ nav a {
     border-radius: 50%;
 }
 
-/* TEXTO MAIS LEVE */
+/* TEXTO */
 .hero-texto {
     max-width: 350px;
 }
 
+.hero-texto h2 {
+    font-weight: 500;
+}
+
 .hero-texto p {
-    font-size: 15px;
-    color: #666;
+    font-size: 14px;
+    color: #777;
     line-height: 1.7;
 }
 
-/* BOTÃO IGUAL DO VÍDEO */
+/* BOTÃO */
 .botao {
     display: inline-block;
     margin-top: 15px;
     padding: 8px 18px;
-    font-size: 14px;
-    background: #4f6ef7;
+    font-size: 13px;
+    background: linear-gradient(135deg, #5f72ff, #7f8cff);
     color: white;
     border-radius: 20px;
     text-decoration: none;
@@ -70,11 +83,11 @@ nav a {
 }
 
 .sobre-texto {
-    max-width: 500px;
+    max-width: 480px;
     margin: auto;
-    font-size: 15px;
+    font-size: 14px;
     line-height: 1.9;
-    color: #666;
+    color: #777;
 }
 
 /* PROJETOS */
@@ -83,7 +96,6 @@ nav a {
     padding: 60px 20px;
 }
 
-/* CARDS MAIS COMPACTOS */
 .cards {
     display: flex;
     justify-content: center;
@@ -96,7 +108,7 @@ nav a {
     background: white;
     border-radius: 12px;
     padding: 10px;
-    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
     transition: 0.3s;
 }
 
@@ -121,7 +133,7 @@ nav a {
     color: #777;
 }
 
-/* ANIMAÇÃO MAIS SUAVE */
+/* ANIMAÇÃO */
 .fade {
     opacity: 0;
     transform: translateY(25px);
@@ -131,4 +143,17 @@ nav a {
 .fade.show {
     opacity: 1;
     transform: translateY(0);
+}
+
+/* ESPAÇAMENTO */
+section {
+    margin-bottom: 40px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
 }
