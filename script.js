@@ -43,3 +43,19 @@ new Chart(ctx, {
     }]
   }
 });
+const elementos = document.querySelectorAll('.animar');
+
+function animarScroll() {
+  const alturaTela = window.innerHeight;
+
+  elementos.forEach(el => {
+    const topo = el.getBoundingClientRect().top;
+
+    if (topo < alturaTela - 50) {
+      el.classList.add('ativo');
+    }
+  });
+}
+
+window.addEventListener('scroll', animarScroll);
+animarScroll();
