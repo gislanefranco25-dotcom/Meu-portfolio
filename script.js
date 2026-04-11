@@ -9,7 +9,7 @@ function animar() {
         if (pos < altura - 100) {
             setTimeout(() => {
                 el.classList.add('show');
-            }, i * 120);
+            }, i * 100);
         }
     });
 }
