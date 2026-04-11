@@ -1,8 +1,23 @@
-// PROJETOS
+// PROJETOS COM IMAGEM
 const projetos = [
-  { nome: "Sistema de Protocolo", descricao: "Controle digital de documentos.", icone: "📄" },
-  { nome: "Agendamento Público", descricao: "Organização de atendimentos.", icone: "📅" },
-  { nome: "Painel de Gestão", descricao: "Indicadores administrativos.", icone: "📊" }
+  {
+    nome: "Sistema de Protocolo",
+    descricao: "Controle digital de documentos da prefeitura.",
+    icone: "📄",
+    imagem: "https://images.unsplash.com/photo-1521791136064-7986c2920216"
+  },
+  {
+    nome: "Agendamento Público",
+    descricao: "Organização de atendimentos nas secretarias.",
+    icone: "📅",
+    imagem: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe"
+  },
+  {
+    nome: "Painel de Gestão",
+    descricao: "Dashboard com indicadores administrativos.",
+    icone: "📊",
+    imagem: "https://images.unsplash.com/photo-1551288049-bebda4e38f71"
+  }
 ];
 
 const container = document.getElementById("lista-projetos");
@@ -12,6 +27,7 @@ projetos.forEach(p => {
   card.classList.add("card");
 
   card.innerHTML = `
+    <img src="${p.imagem}" class="img-projeto">
     <div class="icone">${p.icone}</div>
     <h3>${p.nome}</h3>
     <p>${p.descricao}</p>
