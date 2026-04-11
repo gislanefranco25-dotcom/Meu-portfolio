@@ -3,69 +3,56 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sistema Municipal</title>
+  <title>Painel Administrativo</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- LOGIN -->
-<div id="login" class="login-container">
-  <div class="login-box">
-    <h2>🏛️ Acesso ao Sistema</h2>
-    <input type="text" id="usuario" placeholder="Usuário">
-    <input type="password" id="senha" placeholder="Senha">
-    <button onclick="logar()">Entrar</button>
-  </div>
-</div>
+<div class="container">
 
-<!-- SISTEMA -->
-<div id="sistema" style="display:none;">
-  <div class="container">
+  <!-- MENU LATERAL -->
+  <aside class="sidebar">
+    <h2>🏛️ Gestão</h2>
+    <ul>
+      <li><a href="#dashboard">Dashboard</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </aside>
 
-    <!-- MENU LATERAL -->
-    <aside class="sidebar">
-      <h2>🏛️ Gestão</h2>
-      <ul>
-        <li><a href="#dashboard">Dashboard</a></li>
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#projetos">Projetos</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
-    </aside>
+  <!-- CONTEÚDO -->
+  <main class="content">
 
-    <!-- CONTEÚDO -->
-    <main class="content">
+    <section id="dashboard">
+      <h1>Painel Administrativo</h1>
+      <div class="dashboard">
+        <div class="box">📄 Protocolos: 120</div>
+        <div class="box">📅 Atendimentos: 45</div>
+        <div class="box">👥 Cidadãos: 300</div>
+      </div>
+    </section>
 
-      <section id="dashboard">
-        <h1>Painel Administrativo</h1>
-        <div class="dashboard">
-          <div class="box">📄 Protocolos: 120</div>
-          <div class="box">📅 Atendimentos: 45</div>
-          <div class="box">👥 Cidadãos: 300</div>
-        </div>
-      </section>
+    <section id="sobre">
+      <h2>Sobre Mim</h2>
+      <p>
+        Secretária de Governo Municipal e estudante de Análise e Desenvolvimento de Sistemas,
+        com foco em soluções digitais para gestão pública.
+      </p>
+    </section>
 
-      <section id="sobre">
-        <h2>Sobre Mim</h2>
-        <p>
-          Secretária de Governo Municipal e estudante de Análise e Desenvolvimento de Sistemas,
-          com foco em soluções digitais para gestão pública.
-        </p>
-      </section>
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <div id="lista-projetos"></div>
+    </section>
 
-      <section id="projetos">
-        <h2>Projetos</h2>
-        <div id="lista-projetos"></div>
-      </section>
+    <section id="contato">
+      <h2>Contato</h2>
+      <p>Email: sgoverno5@gmail.com</p>
+    </section>
 
-      <section id="contato">
-        <h2>Contato</h2>
-        <p>Email: sgoverno5@gmail.com</p>
-      </section>
+  </main>
 
-    </main>
-
-  </div>
 </div>
 
 <script src="script.js"></script>
