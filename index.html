@@ -1,49 +1,51 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfólio - Gislane Franco</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>Portfólio - Gislane Franco</title>
+    <link rel="stylesheet" href="estilo.css">
 </head>
-
 <body>
 
 <header>
-  <h2>Gislane Franco</h2>
-  <nav>
-    <a href="#sobre">Sobre</a>
-    <a href="#projetos">Projetos</a>
-  </nav>
+    <h1>Gislane Franco</h1>
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+    </nav>
 </header>
 
-<section id="sobre">
-  <div class="container">
-
-    <img src="images/perfil.jpg" class="foto">
-
-    <div>
-      <h1>👩‍💼 Secretária de Governo</h1>
-      <p>
-        Sou Secretária de Governo Municipal, com experiência em gestão administrativa,
-        atendimento institucional e organização de processos públicos.
-        Estudante de Análise e Desenvolvimento de Sistemas.
-      </p>
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <h2>👩‍💼 Secretária de Governo</h2>
+        <p>Gestão pública com foco em inovação, organização e eficiência administrativa.</p>
     </div>
 
-  </div>
+    <img src="imagens/perfil.jpg" class="foto">
 </section>
 
-<section id="projetos">
-  <h2>Meus Projetos</h2>
-  <div id="lista-projetos" class="grid"></div>
+<!-- SOBRE -->
+<section id="sobre" class="sobre">
+    <h2>Sobre Mim</h2>
+    <p>
+        Sou Secretária de Governo Municipal, com experiência em gestão administrativa,
+        atendimento institucional e organização de processos públicos.
+        Atualmente estudo Análise e Desenvolvimento de Sistemas, buscando unir tecnologia
+        e gestão pública para melhorar os serviços à população.
+    </p>
+</section>
+
+<!-- PROJETOS -->
+<section id="projetos" class="projetos">
+    <h2>Projetos Desenvolvidos</h2>
+    <div id="lista-projetos" class="cards"></div>
 </section>
 
 <footer>
-  <p>© 2026 - Gislane Franco</p>
+    <p>© 2026 - Gislane Franco</p>
 </footer>
 
 <script src="script.js"></script>
-
 </body>
 </html>
