@@ -1,3 +1,4 @@
+// PROJETOS
 const projetos = [
   {
     nome: "Sistema de Protocolo",
@@ -30,6 +31,8 @@ projetos.forEach(projeto => {
 
   container.appendChild(card);
 });
+
+// GRÁFICO
 const ctx = document.getElementById('grafico');
 
 new Chart(ctx, {
@@ -43,6 +46,8 @@ new Chart(ctx, {
     }]
   }
 });
+
+// ANIMAÇÃO
 const elementos = document.querySelectorAll('.animar');
 
 function animarScroll() {
