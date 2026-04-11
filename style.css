@@ -3,7 +3,23 @@ body {
     font-family: 'Segoe UI', sans-serif;
     background: #eef1f7;
 }
+/* SOBRE */
+.sobre {
+    text-align: center;
+}
 
+.sobre-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.6;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.dark .sobre-box {
+    background: #1e1e1e;
+}
 /* HEADER */
 header {
     position: sticky;
