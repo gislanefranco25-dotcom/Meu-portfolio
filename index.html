@@ -3,63 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Painel Administrativo</title>
+  <title>Sistema Municipal</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="container">
+<!-- MENU SUPERIOR -->
+<header class="topo">
+  <h2>🏛️ Prefeitura Municipal</h2>
+  <nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
 
-  <!-- MENU LATERAL -->
-  <aside class="sidebar">
-    <h2>🏛️ Gestão</h2>
-    <ul>
-      <li><a href="#dashboard">Dashboard</a></li>
-      <li><a href="#sobre">Sobre</a></li>
-      <li><a href="#projetos">Projetos</a></li>
-      <li><a href="#contato">Contato</a></li>
-    </ul>
-  </aside>
+<!-- BANNER -->
+<section class="hero">
+  <h1>Sistema de Gestão Municipal</h1>
+  <p>Modernização e organização dos serviços públicos</p>
+</section>
 
-  <!-- CONTEÚDO -->
-  <main class="content">
+<!-- CONTEÚDO -->
+<main class="content">
 
-    <section id="dashboard" class="animar">
-      <h1>Painel Administrativo</h1>
+  <section id="dashboard" class="animar">
+    <h2>Painel Administrativo</h2>
 
-      <div class="dashboard">
-        <div class="box">📄 Protocolos: 120</div>
-        <div class="box">📅 Atendimentos: 45</div>
-        <div class="box">👥 Cidadãos: 300</div>
-      </div>
+    <div class="dashboard">
+      <div class="box">📄 Protocolos: 120</div>
+      <div class="box">📅 Atendimentos: 45</div>
+      <div class="box">👥 Cidadãos: 300</div>
+    </div>
 
-      <!-- GRÁFICO -->
-      <canvas id="grafico" style="max-width:600px; margin-top:20px;"></canvas>
-    </section>
+    <canvas id="grafico"></canvas>
+  </section>
 
-    <section id="sobre" class="animar">
-      <h2>Sobre Mim</h2>
-      <p>
-        Secretária de Governo Municipal e estudante de Análise e Desenvolvimento de Sistemas,
-        com foco em soluções digitais para gestão pública.
-      </p>
-    </section>
+  <section id="sobre" class="animar">
+    <h2>Sobre Mim</h2>
+    <p>
+      Atuando na Secretaria de Governo Municipal, com experiência em gestão administrativa e organização de processos públicos. 
+      Atualmente em formação na área de tecnologia, com foco na digitalização e melhoria dos serviços públicos.
+    </p>
+  </section>
 
-    <section id="projetos" class="animar">
-      <h2>📁 Projetos Desenvolvidos</h2>
-      <div id="lista-projetos"></div>
-    </section>
+  <section id="projetos" class="animar">
+    <h2>📁 Projetos Desenvolvidos</h2>
+    <div id="lista-projetos"></div>
+  </section>
 
-    <section id="contato" class="animar">
-      <h2>Contato</h2>
-      <p>Email: sgoverno5@gmail.com</p>
-    </section>
+  <section id="contato" class="animar">
+    <h2>Contato</h2>
+    <p>Email: sgoverno5@gmail.com</p>
+  </section>
 
-  </main>
+</main>
 
-</div>
-
-<!-- CHART -->
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script src="script.js"></script>
 
