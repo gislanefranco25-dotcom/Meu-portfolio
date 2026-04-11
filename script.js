@@ -1,32 +1,31 @@
 const projetos = [
-  {
-    nome: "Sistema de Protocolo Administrativo",
-    descricao: "Registro e controle de documentos oficiais da prefeitura.",
-    imagem: "images/protocolo.jpg"
-  },
-  {
-    nome: "Agendamento de Atendimento ao Cidadão",
-    descricao: "Organização de atendimentos nas secretarias municipais.",
-    imagem: "images/atendimento.jpg"
-  },
-  {
-    nome: "Painel de Gestão Municipal",
-    descricao: "Acompanhamento de indicadores e demandas administrativas.",
-    imagem: "images/dashboard.jpg"
-  }
+    {
+        titulo: "Sistema de Protocolo Administrativo",
+        descricao: "Registro e controle de documentos oficiais da prefeitura.",
+        imagem: "imagens/protocolo.jpg"
+    },
+    {
+        titulo: "Agendamento de Atendimento",
+        descricao: "Organização de atendimentos nas secretarias municipais.",
+        imagem: "imagens/atendimento.jpg"
+    },
+    {
+        titulo: "Painel de Gestão Municipal",
+        descricao: "Acompanhamento de indicadores e demandas administrativas.",
+        imagem: "imagens/painel.jpg"
+    }
 ];
 
-const lista = document.getElementById("lista-projetos");
+const container = document.getElementById("lista-projetos");
 
-projetos.forEach(p => {
-  const div = document.createElement("div");
-  div.classList.add("card");
-
-  div.innerHTML = `
-    <img src="${p.imagem}" class="img-card">
-    <h3>${p.nome}</h3>
-    <p>${p.descricao}</p>
-  `;
-
-  lista.appendChild(div);
+projetos.forEach(projeto => {
+    container.innerHTML += `
+        <div class="card">
+            <img src="${projeto.imagem}">
+            <div class="card-content">
+                <h3>${projeto.titulo}</h3>
+                <p>${projeto.descricao}</p>
+            </div>
+        </div>
+    `;
 });
