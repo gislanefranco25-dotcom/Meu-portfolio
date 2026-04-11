@@ -2,39 +2,29 @@
 <html lang="pt-br">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Painel de Gestão</title>
+<title>Painel</title>
 
 <style>
 body {
-    margin: 0;
     font-family: Arial;
     background: #eef1f7;
 }
 
 .container {
-    max-width: 900px;
-    margin: 40px auto;
+    max-width: 800px;
+    margin: auto;
     background: white;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
-}
-
-img {
-    width: 100%;
+    padding: 20px;
     border-radius: 10px;
 }
 
-.botao {
-    display: inline-block;
-    margin-top: 20px;
-    padding: 10px;
+.box {
     background: #5f72bd;
     color: white;
-    border-radius: 8px;
-    text-decoration: none;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    display: inline-block;
 }
 </style>
 </head>
@@ -43,22 +33,25 @@ img {
 
 <div class="container">
 
-<h1>Painel de Gestão</h1>
+<h1>📊 Painel de Gestão</h1>
 
-<img src="../painel.jpg">
+<div class="box">Protocolos: <span id="p1">0</span></div>
+<div class="box">Atendimentos: <span id="p2">0</span></div>
 
-<p>
-Painel desenvolvido para visualização de dados e indicadores administrativos,
-permitindo acompanhamento em tempo real.
-</p>
+<br><br>
+<button onclick="atualizar()">Atualizar Dados</button>
 
-<p>
-Auxilia gestores na tomada de decisões estratégicas.
-</p>
-
-<a href="../index.html" class="botao">⬅ Voltar</a>
+<br><br>
+<a href="../index.html">⬅ Voltar</a>
 
 </div>
+
+<script>
+function atualizar(){
+ document.getElementById("p1").innerText = Math.floor(Math.random()*50);
+ document.getElementById("p2").innerText = Math.floor(Math.random()*30);
+}
+</script>
 
 </body>
 </html>
