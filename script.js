@@ -1,16 +1,29 @@
 const elementos = document.querySelectorAll('.fade');
 
 function animar() {
-    const altura = window.innerHeight;
+    const alturaTela = window.innerHeight;
 
-    elementos.forEach((el) => {
-        const pos = el.getBoundingClientRect().top;
+    elementos.forEach((el, index) => {
+        const posicao = el.getBoundingClientRect().top;
 
-        if (pos < altura - 80) {
-            el.classList.add('show');
+        if (posicao < alturaTela - 80) {
+            setTimeout(() => {
+                el.classList.add('show');
+            }, index * 120);
         }
     });
 }
 
-window.addEventListener('scroll', animar);
+let ticking = false;
+
+window.addEventListener('scroll', () => {
+    if (!ticking) {
+        window.requestAnimationFrame(() => {
+            animar();
+            ticking = false;
+        });
+        ticking = true;
+    }
+});
+
 window.addEventListener('load', animar);
