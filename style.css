@@ -1,162 +1,158 @@
 body {
     margin: 0;
     font-family: 'Segoe UI', sans-serif;
-    background: #f5f7fb;
+    background: #f6f8fc;
     color: #333;
 }
 
-/* HEADER */
+/* HEADER MAIS SUAVE */
 header {
-    background: linear-gradient(135deg, #4f6ef7, #6a8cff);
-    padding: 18px;
+    background: linear-gradient(135deg, #5a73f5, #7d8cff);
+    padding: 22px;
     text-align: center;
     color: white;
 }
 
 header h1 {
-    font-size: 22px;
+    font-size: 20px;
     font-weight: 500;
 }
 
 nav a {
     color: white;
-    margin: 0 10px;
-    font-size: 14px;
+    margin: 0 12px;
+    font-size: 13px;
     text-decoration: none;
-    opacity: 0.9;
+    opacity: 0.85;
 }
 
-/* HERO */
+/* HERO MAIS ELEGANTE */
 .hero {
-    max-width: 800px;
+    max-width: 750px;
     margin: auto;
     display: flex;
     align-items: center;
-    gap: 40px;
-    padding: 70px 20px;
-    flex-wrap: wrap;
+    gap: 50px;
+    padding: 90px 20px;
     justify-content: center;
+    flex-wrap: wrap;
     background: #ffffff;
-    border-bottom: 1px solid #eee;
 }
 
 .foto {
-    width: 110px;
+    width: 105px;
     border-radius: 50%;
 }
 
-/* TEXTO */
+/* TEXTO MAIS FINO */
 .hero-texto {
-    max-width: 350px;
+    max-width: 320px;
 }
 
 .hero-texto h2 {
+    font-size: 18px;
     font-weight: 500;
 }
 
 .hero-texto p {
-    font-size: 14px;
+    font-size: 13.5px;
     color: #777;
-    line-height: 1.7;
+    line-height: 1.8;
 }
 
-/* BOTÃO */
+/* BOTÃO IGUAL DO VÍDEO */
 .botao {
     display: inline-block;
-    margin-top: 15px;
-    padding: 8px 18px;
-    font-size: 13px;
-    background: linear-gradient(135deg, #6a7cff, #8fa0ff);
+    margin-top: 18px;
+    padding: 7px 16px;
+    font-size: 12.5px;
+    background: linear-gradient(135deg, #6d7cff, #9aa7ff);
     color: white;
     border-radius: 20px;
     text-decoration: none;
-    transition: 0.3s;
+    transition: 0.25s;
 }
 
 .botao:hover {
-    transform: scale(1.05);
+    transform: scale(1.04);
 }
 
-/* SOBRE */
+/* SOBRE MAIS LIMPO */
 .sobre {
     text-align: center;
-    padding: 60px 20px;
-    margin-top: -10px;
-    background: #f9faff;
+    padding: 70px 20px;
+    background: #f9fbff;
 }
 
 .sobre-texto {
-    max-width: 480px;
+    max-width: 420px;
     margin: auto;
-    font-size: 14px;
-    line-height: 1.9;
+    font-size: 13.5px;
+    line-height: 2;
     color: #777;
 }
 
 /* TÍTULOS */
 h2 {
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 500;
+    margin-bottom: 15px;
 }
 
 /* PROJETOS */
 #projetos {
     text-align: center;
-    padding: 60px 20px;
+    padding: 70px 20px;
 }
 
+/* CARDS MAIS DELICADOS */
 .cards {
     display: flex;
     justify-content: center;
-    gap: 18px;
+    gap: 16px;
     flex-wrap: wrap;
 }
 
 .card {
-    width: 200px;
+    width: 190px;
     background: white;
     border-radius: 12px;
     padding: 10px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
     transition: 0.3s;
 }
 
 .card:hover {
-    transform: translateY(-6px);
+    transform: translateY(-5px);
 }
 
 .card img {
     width: 100%;
-    height: 110px;
+    height: 105px;
     object-fit: cover;
     border-radius: 8px;
 }
 
 .card h3 {
-    font-size: 15px;
-    margin: 8px 0 5px;
+    font-size: 14px;
+    margin: 8px 0 4px;
 }
 
 .card p {
-    font-size: 13px;
-    color: #777;
+    font-size: 12px;
+    color: #888;
 }
 
-/* ANIMAÇÃO */
+/* ANIMAÇÃO IGUAL VÍDEO */
 .fade {
     opacity: 0;
-    transform: translateY(25px);
-    transition: 0.6s ease;
+    transform: translateY(20px);
+    transition: 0.5s ease;
 }
 
 .fade.show {
     opacity: 1;
     transform: translateY(0);
-}
-
-/* ESPAÇAMENTO */
-section {
-    margin-bottom: 40px;
 }
 
 /* RESPONSIVO */
