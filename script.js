@@ -1,29 +1,16 @@
 const elementos = document.querySelectorAll('.fade');
 
 function animar() {
-    const alturaTela = window.innerHeight;
+    const altura = window.innerHeight;
 
-    elementos.forEach((el, index) => {
-        const posicao = el.getBoundingClientRect().top;
+    elementos.forEach((el) => {
+        const pos = el.getBoundingClientRect().top;
 
-        if (posicao < alturaTela - 80) {
-            setTimeout(() => {
-                el.classList.add('show');
-            }, index * 120);
+        if (pos < altura - 80) {
+            el.classList.add('show');
         }
     });
 }
 
-let ticking = false;
-
-window.addEventListener('scroll', () => {
-    if (!ticking) {
-        window.requestAnimationFrame(() => {
-            animar();
-            ticking = false;
-        });
-        ticking = true;
-    }
-});
-
+window.addEventListener('scroll', animar);
 window.addEventListener('load', animar);
