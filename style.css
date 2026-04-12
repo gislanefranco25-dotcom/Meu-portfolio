@@ -173,3 +173,9 @@ body {
         transform: translateY(0);
     }
 }
+.card, .sobre, .hero {
+    opacity: 0;
+    transform: translateY(30px);
+}.card, .sobre, .hero {
+    transition: 0.6s ease;
+}
