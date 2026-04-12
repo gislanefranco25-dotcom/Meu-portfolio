@@ -13,4 +13,8 @@ function animarScroll() {
     });
 }
 
+/* roda ao rolar */
 window.addEventListener('scroll', animarScroll);
+
+/* roda ao carregar */
+window.addEventListener('load', animarScroll);
