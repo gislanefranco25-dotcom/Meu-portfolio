@@ -1,7 +1,8 @@
+/* RESET */
 body {
     margin: 0;
     font-family: 'Segoe UI', sans-serif;
-    background: #f5f7fb;
+    background: #f5f7fb; /* ✅ fundo correto */
     color: #333;
 }
 
@@ -27,19 +28,21 @@ nav a {
 
 /* HERO CENTRAL (IGUAL AO VÍDEO) */
 .hero {
-    max-width: 600px;
-    margin: 50px auto;
+    width: 100%;
+    max-width: 800px; /* ✅ largura correta */
+    margin: 60px auto;
     display: flex;
-    flex-direction: column; /* 🔥 AGORA FICA EM COLUNA */
+    flex-direction: column; /* 🔥 centralizado vertical */
     align-items: center;
     text-align: center;
     gap: 20px;
 }
 
+/* FOTO */
 .foto {
     width: 120px;
     border-radius: 50%;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
 }
 
 /* TEXTO */
@@ -62,6 +65,11 @@ nav a {
     border-radius: 20px;
     text-decoration: none;
     display: inline-block;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    transform: scale(1.05);
 }
 
 /* SOBRE */
@@ -84,7 +92,7 @@ nav a {
     padding: 60px 20px;
 }
 
-/* CARDS EM COLUNA (IGUAL VÍDEO) */
+/* CARDS EM COLUNA (IGUAL AO VÍDEO) */
 .cards {
     display: flex;
     flex-direction: column; /* 🔥 vertical */
@@ -99,7 +107,7 @@ nav a {
     background: white;
     border-radius: 12px;
     padding: 10px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
 }
 
 .card img {
@@ -139,4 +147,9 @@ nav a {
 .fade.show {
     opacity: 1;
     transform: translateY(0);
+}
+
+/* GARANTE LARGURA TOTAL */
+section {
+    width: 100%;
 }
