@@ -162,3 +162,50 @@ h2 {
         text-align: center;
     }
 }
+/* SCROLL SUAVE */
+html {
+    scroll-behavior: smooth;
+}
+
+/* HEADER DINÂMICO */
+#header {
+    transition: all 0.3s ease;
+}
+
+/* QUANDO ROLAR */
+.header-scroll {
+    background: rgba(90, 115, 245, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+/* ANIMAÇÃO MAIS SUAVE */
+.fade {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* BOTÃO COM FEEDBACK PREMIUM */
+.botao {
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.botao:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* CARD MAIS PREMIUM */
+.card {
+    transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card:hover {
+    transform: translateY(-6px) scale(1.01);
+}
+
+/* TRANSIÇÃO GLOBAL */
+* {
+    -webkit-font-smoothing: antialiased;
+}
