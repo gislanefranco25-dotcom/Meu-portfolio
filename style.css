@@ -172,3 +172,6 @@ h2 {
         text-align: center;
     }
 }
+body {
+    background: red !important;
+}
