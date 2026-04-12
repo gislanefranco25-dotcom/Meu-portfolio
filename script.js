@@ -6,7 +6,7 @@ function animar() {
     elementos.forEach((el) => {
         const pos = el.getBoundingClientRect().top;
 
-        if (pos < altura - 80) {
+        if (pos < altura - 100) {
             el.classList.add('show');
         }
     });
