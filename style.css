@@ -1,15 +1,14 @@
-/* BASE */
 body {
     margin: 0;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Segoe UI', sans-serif;
     background: #f5f7fb;
-    color: #2d2d2d;
+    color: #333;
 }
 
 /* HEADER */
 #header {
     background: linear-gradient(135deg, #5f72ff, #8fa0ff);
-    padding: 20px 0 15px;
+    padding: 18px;
     text-align: center;
     color: white;
 }
@@ -17,96 +16,83 @@ body {
 #header h1 {
     font-size: 20px;
     font-weight: 500;
-    margin: 0;
-}
-
-nav {
-    margin-top: 6px;
+    margin-bottom: 5px;
 }
 
 nav a {
     color: white;
-    margin: 0 12px;
+    margin: 0 10px;
     font-size: 13px;
     text-decoration: none;
-    opacity: 0.85;
-    transition: 0.2s;
+    opacity: 0.9;
 }
 
-nav a:hover {
-    opacity: 1;
-}
-
-/* HERO */
+/* HERO (AGORA IGUAL AO VÍDEO) */
 .hero {
-    max-width: 880px;
-    margin: 50px auto 0;
+    max-width: 900px;
+    margin: 40px auto 0;
     display: flex;
     align-items: center;
     gap: 50px;
-    padding: 60px 20px;
-    justify-content: center;
-    background: white;
-    border-radius: 14px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    padding: 80px 20px;
+    justify-content: flex-start; /* 🔥 ALINHAMENTO CORRETO */
+    flex-wrap: wrap;
+    background: #ffffff;
 }
 
-/* FOTO */
 .foto {
-    width: 110px;
-    height: 110px;
+    width: 100px;
     border-radius: 50%;
-    object-fit: cover;
 }
 
-/* TEXTO */
+/* TEXTO HERO */
 .hero-texto {
-    max-width: 320px;
+    max-width: 400px;
+    text-align: left; /* 🔥 IMPORTANTE */
 }
 
 .hero-texto h2 {
     font-size: 18px;
-    font-weight: 500;
-    margin-bottom: 6px;
+    margin-bottom: 5px;
 }
 
 .hero-texto p {
     font-size: 14px;
-    color: #6f6f6f;
-    line-height: 1.7;
+    color: #777;
+    line-height: 1.8;
 }
 
 /* BOTÃO */
 .botao {
     display: inline-block;
-    margin-top: 20px;
-    padding: 10px 24px;
-    font-size: 13px;
+    margin-top: 18px;
+    padding: 10px 22px;
+    font-size: 14px;
     background: linear-gradient(135deg, #6d7cff, #9aa7ff);
     color: white;
-    border-radius: 22px;
+    border-radius: 20px;
     text-decoration: none;
-    transition: all 0.25s ease;
+    transition: 0.3s;
 }
 
 .botao:hover {
-    transform: translateY(-2px);
+    transform: scale(1.05);
 }
 
 /* SOBRE */
 .sobre {
     text-align: center;
-    padding: 90px 20px 70px;
+    padding: 90px 20px;
     margin-top: 40px;
     background: #f9fbff;
 }
 
 .sobre-texto {
-    max-width: 580px;
-    margin: 0 auto;
+    max-width: 500px;
+    margin: auto;
     font-size: 14px;
-    line-height: 1.8;
-    color: #6f6f6f;
+    line-height: 1.9;
+    color: #777;
 }
 
 /* TÍTULOS */
@@ -120,56 +106,53 @@ h2 {
 #projetos {
     text-align: center;
     padding: 90px 20px;
+    margin-top: 40px;
 }
 
 /* CARDS */
 .cards {
     display: flex;
     justify-content: center;
-    gap: 22px;
+    align-items: flex-start;
+    gap: 25px;
     flex-wrap: wrap;
-    margin-top: 20px;
 }
 
-/* CARD */
 .card {
-    width: 220px;
+    width: 240px;
     background: white;
-    border-radius: 12px;
+    border-radius: 10px;
     padding: 10px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
-    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+    transition: 0.3s;
 }
 
 .card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
 }
 
-/* IMG */
 .card img {
     width: 100%;
-    height: 130px;
+    height: 150px;
     object-fit: cover;
     border-radius: 8px;
 }
 
 .card h3 {
-    font-size: 14px;
+    font-size: 15px;
     margin: 8px 0 4px;
-    font-weight: 500;
 }
 
 .card p {
-    font-size: 12px;
+    font-size: 13px;
     color: #777;
 }
 
 /* ANIMAÇÃO */
 .fade {
     opacity: 0;
-    transform: translateY(15px);
-    transition: all 0.5s ease;
+    transform: translateY(20px);
+    transition: 0.5s ease;
 }
 
 .fade.show {
@@ -177,19 +160,15 @@ h2 {
     transform: translateY(0);
 }
 
-/* FOOTER */
-footer {
-    text-align: center;
-    padding: 25px;
-    font-size: 13px;
-    color: #888;
-}
-
 /* RESPONSIVO */
 @media (max-width: 768px) {
     .hero {
         flex-direction: column;
         text-align: center;
-        gap: 25px;
+        justify-content: center;
+    }
+
+    .hero-texto {
+        text-align: center;
     }
 }
