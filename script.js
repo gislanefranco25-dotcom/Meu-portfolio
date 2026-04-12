@@ -1,16 +1,16 @@
-const elementos = document.querySelectorAll('.fade');
+const elementos = document.querySelectorAll('.card, .sobre, .hero');
 
-function animar() {
+function animarScroll() {
     const altura = window.innerHeight;
 
-    elementos.forEach((el) => {
+    elementos.forEach(el => {
         const pos = el.getBoundingClientRect().top;
 
-        if (pos < altura - 80) {
-            el.classList.add('show');
+        if (pos < altura - 100) {
+            el.style.opacity = "1";
+            el.style.transform = "translateY(0)";
         }
     });
 }
 
-window.addEventListener('scroll', animar);
-window.addEventListener('load', animar);
+window.addEventListener('scroll', animarScroll);
